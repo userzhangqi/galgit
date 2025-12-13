@@ -1,3 +1,4 @@
 OxygenNotIncluded.exe filter=lfs diff=lfs merge=lfs -text
 README.md filter=lfs diff=lfs merge=lfs -text
 Stardew.Valley.v1.6.15-P2P.rar filter=lfs diff=lfs merge=lfs -text
+XIAOCHOU.exe filter=lfs diff=lfs merge=lfs -text
